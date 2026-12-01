@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Photo Gallery</h1>
+  <p class="subtitle">Nature moments: hover over a thumbnail to preview it</p>
+
+  <!-- Main preview container -->
+  <div id="image">Hover over an image below to display here.</div>
+
+  <div class="thumbnails">
+    <img src="images/mountain-lake.png" alt="Snowy mountain reflected in a calm lake at sunset"
+         onmouseover="upDate(this)" onmouseout="unDo()">
+    <img src="images/flower-meadow-sunset.png" alt="Meadow of pink wildflowers under a glowing sunset sky"
+         onmouseover="upDate(this)" onmouseout="unDo()">
+    <img src="images/pink-flowers-sunrise.png" alt="Sun rising over blue mountains above pink flower slopes"
+         onmouseover="upDate(this)" onmouseout="unDo()">
+    <img src="images/water-lily.png" alt="White water lily floating among dew-covered leaves"
+         onmouseover="upDate(this)" onmouseout="unDo()">
+    <img src="images/lakeside-bench.png" alt="Wooden bench facing a lake and snowy mountains"
+         onmouseover="upDate(this)" onmouseout="unDo()">
+  </div>
+
+  <footer>&copy; 2026 CSS. JavaScript Photo Gallery Project.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

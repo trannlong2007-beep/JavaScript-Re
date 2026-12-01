@@ -1,0 +1,78 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #fff;
+  margin: 0;
+  padding: 30px 20px 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  /* Sunset-style gradient background */
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 140, 90, 0.35), transparent 45%),
+    radial-gradient(circle at 80% 85%, rgba(190, 80, 200, 0.35), transparent 45%),
+    linear-gradient(160deg, #1b1f3b 0%, #3a2a5c 50%, #1d4e5f 100%);
+  background-attachment: fixed;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  color: #d8d4ea;
+  font-size: 1rem;
+}
+
+/* Main preview container */
+#image {
+  width: 600px;
+  max-width: 95%;
+  height: 400px;
+  margin: 0 auto 24px;
+  background-color: rgba(0, 0, 0, 0.45);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 12px 14px;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+.thumbnails img {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  margin: 6px;
+  border: 3px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.thumbnails img:hover,
+.thumbnails img:focus {
+  border-color: #ffb36b;
+  transform: scale(1.08);
+  outline: none;
+}
+
+/* Copyright pinned to bottom middle */
+footer {
+  margin-top: auto;
+  padding: 30px 0 18px;
+  font-size: 0.9rem;
+  color: #c9c4de;
+}
