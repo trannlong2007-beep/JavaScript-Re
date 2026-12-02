@@ -1,3 +1,3 @@
 # Interactive Photo Gallery
-Hover (or Tab to) a thumbnail to preview it. Files: index.html, style.css, script.js, images/.
-Open with the VS Code "Live Server" extension, or just double-click index.html.
+Responsive gallery (figure/figcaption, CSS grid, 4 media queries) with a JavaScript hover/focus preview.
+Files: index.html, style.css, script.js, images/.

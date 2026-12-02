@@ -8,26 +8,63 @@
 </head>
 <body>
 
-  <h1>Photo Gallery</h1>
-  <p class="subtitle">Nature moments: hover over a thumbnail to preview it</p>
+  <header id="top">
+    <h1>Photo Gallery</h1>
+    <p class="subtitle">Nature moments: mountains, meadows and quiet water</p>
+  </header>
 
-  <!-- Main preview container -->
-  <div id="image">Hover over an image below to display here.</div>
+  <main>
+    <p class="intro">
+      These five photos are my favorite calm places in nature, from snowy peaks
+      to flower-covered hills. Hover over a picture, or press Tab to focus it,
+      and a larger preview appears in the box below.
+    </p>
 
-  <div class="thumbnails">
-    <img src="images/mountain-lake.png" alt="Snowy mountain reflected in a calm lake at sunset"
-         onmouseover="upDate(this)" onmouseout="unDo()">
-    <img src="images/flower-meadow-sunset.png" alt="Meadow of pink wildflowers under a glowing sunset sky"
-         onmouseover="upDate(this)" onmouseout="unDo()">
-    <img src="images/pink-flowers-sunrise.png" alt="Sun rising over blue mountains above pink flower slopes"
-         onmouseover="upDate(this)" onmouseout="unDo()">
-    <img src="images/water-lily.png" alt="White water lily floating among dew-covered leaves"
-         onmouseover="upDate(this)" onmouseout="unDo()">
-    <img src="images/lakeside-bench.png" alt="Wooden bench facing a lake and snowy mountains"
-         onmouseover="upDate(this)" onmouseout="unDo()">
-  </div>
+    <!-- Main preview container (updated by script.js) -->
+    <div id="image" aria-live="polite">Hover over an image below to display here.</div>
 
-  <footer>&copy; 2026 CSS. JavaScript Photo Gallery Project.</footer>
+    <div class="gallery">
+      <figure>
+        <img src="images/mountain-lake.png"
+             alt="Snowy mountain reflected in a calm lake at sunset"
+             onmouseover="upDate(this)" onmouseout="unDo()">
+        <figcaption>Mountain Lake</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/flower-meadow-sunset.png"
+             alt="Meadow of pink wildflowers under a glowing sunset sky"
+             onmouseover="upDate(this)" onmouseout="unDo()">
+        <figcaption>Flower Meadow</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/pink-flowers-sunrise.png"
+             alt="Sun rising over blue mountains above pink flower slopes"
+             onmouseover="upDate(this)" onmouseout="unDo()">
+        <figcaption>Sunrise Slopes</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/water-lily.png"
+             alt="White water lily floating among dew-covered leaves"
+             onmouseover="upDate(this)" onmouseout="unDo()">
+        <figcaption>Water Lily</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/lakeside-bench.png"
+             alt="Wooden bench facing a lake and snowy mountains"
+             onmouseover="upDate(this)" onmouseout="unDo()">
+        <figcaption>Lakeside Bench</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name. JavaScript Photo Gallery Project.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
 
   <script src="script.js"></script>
 </body>
